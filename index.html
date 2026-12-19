@@ -1,23 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Random Gradient Color</title>
-    <link rel="stylesheet" href="./main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Gradient Color</title>
+  <link rel="stylesheet" href="./main.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Random Gradient Color</h1>
-        <small>click me</small>
-    </div>
-    <p class="color-text">linear-gradient( 43deg, #f3c857, #413f81 )</p>
-    <small class="copyright">
-        by
-        <a href="https://www.github.com/khusniddiniskandarov">Khusniddin Iskandarov</a>
-    </small>
+  <main class="card">
+    <h1>Random Gradient</h1>
+    <p class="subtitle">Click generate or press Space for a fresh CSS gradient.</p>
 
-    <!-- JS -->
-    <script src="./ap.js"></script>
+    <div class="swatches">
+      <div class="swatch"><span id="swatch1"></span><code id="hex1">#413f81</code></div>
+      <div class="swatch"><span id="swatch2"></span><code id="hex2">#c850c0</code></div>
+    </div>
+
+    <div class="code-box">
+      <code class="color-text">linear-gradient(43deg, #413f81, #c850c0)</code>
+    </div>
+
+    <div class="actions">
+      <button id="generateBtn" class="btn btn-primary" type="button">Generate New</button>
+      <button id="copyBtn" class="btn btn-secondary" type="button">Copy CSS</button>
+    </div>
+  </main>
+
+  <small class="copyright">
+    by <a href="https://github.com/KhusniddinIskandarov" target="_blank" rel="noopener noreferrer">Khusniddin Iskandarov</a>
+  </small>
+
+  <script src="./ap.js"></script>
 </body>
 </html>
